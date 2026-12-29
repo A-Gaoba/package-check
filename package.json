@@ -1,0 +1,15 @@
+{
+  "name": "package-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checks every npm and PyPI package your project asks for before you install it: does it exist, how old is it, who owns it.",
+  "type": "module",
+  "bin": { "package-check": "check-packages.mjs" },
+  "files": ["check-packages.mjs", "agent-rule.md"],
+  "scripts": { "test": "node test/run.mjs" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/A-Gaoba/package-check.git" },
+  "homepage": "https://gaoba.vercel.app/ar/resources/package-check",
+  "author": "Abdulrahman Gaoba (https://github.com/A-Gaoba)",
+  "license": "MIT"
+}
